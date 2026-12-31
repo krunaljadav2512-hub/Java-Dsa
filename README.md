@@ -94,3 +94,14 @@
 - Hackerrank in a String
 - Quicksort 1 - Partition
 - Pangrams
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/krunaljadav2512-hub/Java-Dsa/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/krunaljadav2512-hub/Java-Dsa/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
