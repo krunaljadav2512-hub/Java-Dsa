@@ -21,6 +21,9 @@
 - 121  - Best Time to Buy and Sell Stock
 - 118  - Pascal's Triangle
 - 9    - Palindrome Number
+- 1    - Two Sum
+- 217  - Contains-Duplicate
+- 242  - Valid Anagram
 
 ## HackerRank
 - Solve Me First
