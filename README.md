@@ -24,6 +24,7 @@
 - 1    - Two Sum
 - 217  - Contains-Duplicate
 - 242  - Valid Anagram
+- 169  - Majority Element
 
 ## HackerRank
 - Solve Me First
